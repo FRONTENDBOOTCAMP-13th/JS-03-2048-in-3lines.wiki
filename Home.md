@@ -23,33 +23,8 @@
 
 <h2>👀 팀원 소개</h2>
 
- <table  style="border: 1px solid gray; padding: 10px;">
-  <thead>
-    <tr>
-      <th style="text-align: center;">조현수</th>
-      <th style="text-align: center;">김태경</th>
-      <th style="text-align: center;">신동수</th>
-      <th style="text-align: center;">장유하</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="text-align: center;">스크럼 마스터</td>
-      <td style="text-align: center;">팀원</td>
-      <td style="text-align: center;">팀원</td>
-      <td style="text-align: center;">팀원</td>
-    </tr>
-    <tr>
-      <td style="text-align: center;">ISTP</td>
-      <td style="text-align: center;">INTP</td>
-      <td style="text-align: center;">INTP</td>
-      <td style="text-align: center;">ESAP</td>
-    </tr>
-    <tr>
-      <td style="text-align: center;">일단 지르고 보자</td>
-      <td style="text-align: center;">good luck</td>
-      <td style="text-align: center;">ㅠㅠ</td>
-      <td style="text-align: center;">1인분 화이팅!!</td>
-    </tr>
-  </tbody>
-</table>
+|      조현수      |  김태경   | 신동수 |     장유하     |
+| :--------------: | :-------: | :----: | :------------: |
+|  스크럼 마스터   |   팀원    |  팀원  |      팀원      |
+|       ISTP       |   INTP    |  INTP  |      ESAP      |
+| 일단 지르고 보자 | good luck |  ㅠㅠ  | 1인분 화이팅!! |
