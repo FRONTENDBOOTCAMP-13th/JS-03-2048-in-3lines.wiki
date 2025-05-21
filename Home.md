@@ -1,4 +1,6 @@
-![세줄요약](https://github.com/FRONTENDBOOTCAMP-13th/JS-03-2048-in-3lines/blob/develop/3line-logo.png)
+<p align="center">
+  <img src="https://github.com/your-repo/your-image.png?raw=true" width="100" />
+</p>
 
 # 🎮 3Lines Vanilla JavaScript Project
 ## 🧩 2048 Game Project
