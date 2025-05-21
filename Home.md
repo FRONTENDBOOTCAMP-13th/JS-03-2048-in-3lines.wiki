@@ -1,3 +1,4 @@
+<p align="center">
 ![세줄요약](3line-logo.png)
 
 ## 📚 PROJECT
@@ -32,7 +33,7 @@
 |  스크럼 마스터   |   팀원    |  팀원  |      팀원      |
 |       ISTP       |   INTP    |  INTP  |      ESFP      |
 | 일단 지르고 보자 | good luck |  ㅠㅠ  | 1인분 화이팅!! |
-
+</p>
 ---
 
 더 많은 내용이 궁금하다면?    
