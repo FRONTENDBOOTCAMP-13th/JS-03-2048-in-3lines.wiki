@@ -93,7 +93,7 @@ npm i
 조현수|김태경|신동수|장유하
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)|![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)|![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)|![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)|
 ||||
-스크럼 마스터<br>타일 병합기능<br>|타일 이동 로직<br>타일 이동 애니메이션|타일 생성<br>게임시작 로직<br>사운드<br>점수 로직<br>배열 초기화<br>|UI 디자인<br>HTML,CSS<br>난이도 로직<br>게임 종료 로직|
+스크럼 마스터<br>타일 병합기능<br>|타일 이동 로직<br>타일 이동 애니메이션|타일 생성<br>게임시작 로직<br>사운드<br>점수 로직<br>배열 초기화<br>|UI 디자인<br>HTML, CSS<br>난이도 로직<br>게임 종료 로직|
 
 
 ---
