@@ -89,21 +89,21 @@ npm i
 #### 👨‍👩‍👧‍👦 팀 소개
 
 > 좋은글이네요<br>하지만 읽지는 않았습니다<br>그래서 누가 세줄요약좀?<br> -누군가의 명언-
+>
+> **안녕하세요 쉽게 알아보고 쉽게 수정할수있게 목표인 팀 세줄요약입니다!**
 
- **안녕하세요 쉽게 알아보고 쉽게 수정할수있게 코딩하는게 목표인 팀 세줄요약입니다!**
 
-
-<div  align="center" style="font-size: 14px;" >
 
 |                                                 팀장                                                  |                                                 팀원                                                  |                                                 팀원                                                  |                                                 팀원                                                  |
 | :---------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------: |
-|              <img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-03-2048-in-3lines/blob/develop/src/team-member-img/hyunsoo.png" height="150px" width="150px">               |              <img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-03-2048-in-3lines/blob/develop/src/team-member-img/teakyung.png" height="150px" width="150px">              |               <img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-03-2048-in-3lines/blob/develop/src/team-member-img/dongsu.jpg" height="150px" width="150px">               |                <img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-03-2048-in-3lines/blob/develop/src/team-member-img/yuha.jpg" height="150px" width="150px">                |
+|              <img src="./src/team-member-img/hyunsoo.png" height="150px" width="150px">               |              <img src="./src/team-member-img/teakyung.png" height="150px" width="150px">              |               <img src="./src/team-member-img/dongsu.jpg" height="150px" width="150px">               |                <img src="./src/team-member-img/yuha.jpg" height="150px" width="150px">                |
 |                                                조현수                                                 |                                                김태경                                                 |                                                신동수                                                 |                                                장유하                                                 |
 | ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white) |
 |                         [조현수 깃허브 링크](https://github.com/johyunsoo33)                          |                          [김태경 깃허브 링크](https://github.com/teakyungg)                           |                  [신동수 깃허브 링크](https://github.com/Dongsusin?tab=repositories)                  |                            [장유하 깃허브 링크](https://github.com/yuha2)                             |
-|                            스크럼 마스터<br>타일 병합기능<br>타임어택 모드                            |                                타일 이동 로직<br>타일 이동 애니메이션                                 |        타일 생성<br>게임시작 로직<br>사운드<br>점수 로직<br>배열 초기화<br>하드모드<br>AI모드         |                   UI 디자인<br>난이도 로직<br>게임 종료<br>마크업<br>스타일링 로직                    |
+|                            스크럼 마스터<br>타일 병합기능<br>타임어택 모드                            |                                타일 이동 로직<br>타일 이동 애니메이션                                 |        타일 생성<br>게임시작 로직<br>사운드<br>점수 로직<br>배열 초기화<br>하드모드<br>AI모드         |                   UI 디자인<br>난이도 로직<br>게임 종료 로직<br>마크업<br>스타일링                    |
 
-</div>
+
+
 
 ---
 
@@ -203,9 +203,3 @@ npm i
 </details>
 
 ---
-
-<p align="center" style="font-size: 14px; ">
-  <strong>멋쟁이 사자처럼 프론트 엔드 부트캠프 13기</strong><br/>
-  <em>Vanilla JS 프로젝트 - 2048 게임</em><br/><br/>
-  Team Members: 조현수 | 장유하 | 김태경 | 신동수
-</p>
