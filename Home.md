@@ -129,6 +129,7 @@ npm i
  ┃  ┣ 📂  src
  ┃  ┃  ┣ 📂 scripts
  ┃  ┃  ┣ 📂 svg
+ ┃  ┃  ┣ 📂 team-member-img
  ┃
  ┣ 📄 package.json
  ┣ 📄 package-lock.json
